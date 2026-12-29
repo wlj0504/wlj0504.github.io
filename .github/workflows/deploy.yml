@@ -1,4 +1,4 @@
-name: Deploy site
+﻿name: Deploy site
 
 on:
   push:
@@ -65,44 +65,45 @@ jobs:
     # available images: https://github.com/actions/runner-images#available-images
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout 🛎️
+      - name: Checkout 馃泿锔?
         uses: actions/checkout@v4
-      - name: Setup Ruby 💎
+      - name: Setup Ruby 馃拵
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3.5"
           bundler-cache: true
-      - name: Setup Python 🐍
+      - name: Setup Python 馃悕
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
           cache: "pip" # caching pip dependencies
-      - name: Setup Node 🧰
+      - name: Setup Node 馃О
         uses: actions/setup-node@v4
         with:
           node-version: "20"
           cache: "npm"
-      - name: Install JS deps 📦
+      - name: Install JS deps 馃摝
         run: npm ci
-      - name: Update _config.yml ⚙️
+      - name: Update _config.yml 鈿欙笍
         uses: fjogeleit/yaml-update-action@main
         with:
           commitChange: false
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
-      - name: Install and Build 🔧
+      - name: Install and Build 馃敡
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
-      - name: Purge unused CSS 🧹
+      - name: Purge unused CSS 馃Ч
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
-      - name: Deploy 🚀
+      - name: Deploy 馃殌
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: _site
+
