@@ -70,7 +70,7 @@ jobs:
       - name: Setup Ruby 馃拵
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          ruby-version: "3.3"
           bundler-cache: true
       - name: Setup Python 馃悕
         uses: actions/setup-python@v5
@@ -106,4 +106,5 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: _site
+
 
