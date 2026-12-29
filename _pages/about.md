@@ -10,7 +10,7 @@ profile:
   image_circular: false
   more_info: >
     <p>Guangzhou, China</p>
-    <p><a href="https://blog.ledongjing.me/">Blog</a></p>
+    <p><a href="https://wlj0504.github.io/blog/">Blog</a></p>
 
 selected_papers: false
 social: true
@@ -26,4 +26,5 @@ I am Lingji Wang （王令基）, a third-year undergraduate in mathematics at S
 
 In the longer term I am drawn to LLM post-training, reinforcement learning, and reasoning agents.
 
-I also keep a [personal blog](https://blog.ledongjing.me/) where I record my studies, research, and life — including a memoir at the end of each semester.
+I also keep a [personal blog](https://wlj0504.github.io/blog/) where I record my studies, research, and life — including a memoir at the end of each semester.
+
