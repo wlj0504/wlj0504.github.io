@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://wlj0504.github.io/sitemap.xml
+Sitemap: https://ledongjing.is-a.dev/sitemap.xml
