@@ -18,7 +18,7 @@ keywords: mathematics, machine learning, continual learning, broad learning syst
 lang: zh-cn
 icon: 鈿涳笍 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
-url: https://wlj0504.github.io
+url: https://ledongjing.is-a.dev
 baseurl:
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
@@ -700,5 +700,6 @@ jsonresume:
   - languages
   - interests
   - references
+
 
 
